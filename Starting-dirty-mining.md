@@ -8,7 +8,9 @@
 Select Tools -> Debug Console and type command
 
 `setgenerate true -1`
+
 _use a specific number of CPU cores, instead of -1_
+
 Type `getmininginfo` to see the status:
 {
   "blocks": 2197,
