@@ -34,7 +34,7 @@ Type `getmininginfo` to see the status:
 
   "chain": "main",
 
-**  "generate": true,**
+  "generate": true,
 
   "hashespersec": 5085
 }
