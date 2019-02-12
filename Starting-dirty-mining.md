@@ -39,7 +39,7 @@ Type `getmininginfo` to see the status:
   "hashespersec": 5085
 
 
-**#### Type in Debug Console **
+Type in Debug Console
 
 `setgenerate false`
 
