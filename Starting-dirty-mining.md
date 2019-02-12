@@ -12,18 +12,30 @@ Select Tools -> Debug Console and type command
 _use a specific number of CPU cores, instead of -1_
 
 Type `getmininginfo` to see the status:
+
 {
   "blocks": 2197,
+
   "currentblocksize": 1000,
+
   "currentblocktx": 0,
+
   "difficulty": 0.1915443970304554,
+
   "errors": "",
+
   "genproclimit": -1,
+
   "networkhashps": 2083141,
+
   "pooledtx": 0,
+
   "testnet": false,
+
   "chain": "main",
-  "generate": true,
+
+**  "generate": true,**
+
   "hashespersec": 5085
 }
 
