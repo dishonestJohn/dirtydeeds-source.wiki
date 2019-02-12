@@ -17,5 +17,6 @@
 4. Save .conf and restart the wallet.
 
 You can also add more nodes manually in Tools -> Debug Console
+
 `addnode 95.179.198.12:5780 add`
  
