@@ -13,7 +13,7 @@ _use a specific number of CPU cores, instead of -1_
 
 Type `getmininginfo` to see the status:
 
-{
+
   "blocks": 2197,
 
   "currentblocksize": 1000,
@@ -37,7 +37,7 @@ Type `getmininginfo` to see the status:
   "generate": true,
 
   "hashespersec": 5085
-}
+
 
 **#### Type in Debug Console **
 
