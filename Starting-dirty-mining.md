@@ -39,3 +39,6 @@ Type `getmininginfo` to see the status:
   "hashespersec": 5085
 }
 
+`setgenerate false`
+
+_To stop mining_
